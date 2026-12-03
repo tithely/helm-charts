@@ -4,6 +4,12 @@ All notable changes to this chart will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-03
+
+### Added
+
+- Init containers without an `image` use the main container's image (`image.repository:image.tag`), so they follow image updates (Argo CD Image Updater writes only `image.tag`). Init containers that set `image` are unchanged.
+
 ## [0.4.0] - 2026-11-24
 
 ### Added
