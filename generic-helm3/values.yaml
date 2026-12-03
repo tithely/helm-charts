@@ -34,7 +34,8 @@ extraObjects: []
 #   tithe.ly/placement: fargate   # Run pod in fargate
 #   tithe.ly/logs_json: "true"    # tell filebeat to attempt to parse logs as json
 
-# Define optional initContainers
+# Define optional initContainers. An init container without `image` uses the main
+# container's image (image.repository:image.tag), so it follows image updates.
 # initContainers: 
 #   sql-migrations:
 #     image: busybox:1.28
